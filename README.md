@@ -1,22 +1,21 @@
 # Hi there! 👋
 
-Welcome to my GitHub profile! I'm Sherwin, a computational chemistry researcher working at the intersection of quantum chemistry and machine learning.
-
-Here's a bit more about me:
+Welcome to my GitHub profile! I'm Sherwin, a computational chemistry researcher working at the intersection of quantum chemistry, machine learning, and agentic AI.
 
 ## 🌟 About Me
 
-- 🧪 I work on computational chemistry — methods, tools, and everything in between.
-- 🚀 I enjoy exploring new techniques and building things that make research easier.
-- 🎓 I believe in knowledge-sharing and reproducible, reusable workflows.
+- 🧪 I work on computational chemistry, ML interatomic potentials, and generative modeling using diffusion models and GNNs.
+- 🤖 I build multi-agent sessions and RAG pipelines for knowledge maintenance and chatbots.
+- 🚀 I enjoy creating reproducible workflows and tools that make research faster.
+- 🎓 I believe in open science and knowledge sharing.
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Python, Shell, Jupyter
-- **ML & simulation:** PyTorch, MACE, ASE, OpenMM
-- **Quantum chemistry & HPC:** ORCA, PySCF, Slurm
-- **Frameworks:** React, agentic coding workflows
-- **Tools:** Git, Linux, VS Code
+- **Languages:** Python, TypeScript, Shell, Jupyter
+- **ML & Modeling:** PyTorch, Diffusion Models, GNNs, Active Learning
+- **Quantum Chemistry & Simulation:** ORCA, PySCF, ASE, OpenMM, Sella, CREST
+- **Agentic AI:** Multi-Agent Systems, RAG, Chatbots, MCP
+- **Frameworks & Tools:** React, Node.js, Git, Linux, Slurm, VS Code
 
 ## 📊 Coding Stats
 
